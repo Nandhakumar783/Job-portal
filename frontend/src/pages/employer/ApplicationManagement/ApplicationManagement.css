@@ -1,0 +1,157 @@
+@import '../EmployerJobs/EmployerJobs.css';
+
+/* Interview Schedule UI */
+.iv-field {
+  margin-bottom: 20px !important;
+}
+
+.interview-form .MuiInputBase-root {
+  background: var(--bg);
+  border-radius: var(--radius);
+}
+
+/* Status Timeline */
+.status-timeline-container {
+  margin-top: 24px;
+  padding: 20px;
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-muted);
+}
+
+.status-timeline {
+  display: flex;
+  align-items: flex-start;
+  gap: 0;
+  position: relative;
+}
+
+.status-step {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.status-step-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  z-index: 2;
+}
+
+.status-step-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--border);
+  background: var(--bg-card);
+  transition: all 0.3s ease;
+}
+
+.status-step-icon.completed,
+.status-step-icon.active {
+  border-width: 0;
+  box-shadow: 0 2px 8px rgba(56, 139, 253, 0.3);
+}
+
+.status-step-icon.rejected {
+  background: var(--red-subtle);
+  border-color: var(--red);
+}
+
+.status-step-label {
+  font-size: 0.8rem;
+  color: var(--text-3);
+  font-weight: 500;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.status-step-label.active {
+  color: var(--text-1);
+  font-weight: 600;
+}
+
+.status-step-connector {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  right: -50%;
+  height: 2px;
+  background: var(--border-muted);
+  z-index: 1;
+  transition: background 0.3s ease;
+}
+
+.status-step:last-child .status-step-connector {
+  display: none;
+}
+
+/* Enhanced Actions */
+.candidate-actions-enhanced {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-muted);
+  gap: 12px;
+}
+
+.action-btn-primary {
+  background: var(--blue) !important;
+  color: #fff !important;
+  font-size: 0.8rem !important;
+  font-weight: 600 !important;
+  padding: 7px 16px !important;
+  border-radius: var(--radius) !important;
+  text-transform: none !important;
+  transition: all 0.2s !important;
+  border: none !important;
+}
+
+.action-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(56, 139, 253, 0.3) !important;
+}
+
+.action-btn-secondary {
+  background: transparent !important;
+  color: var(--text-2) !important;
+  font-size: 0.8rem !important;
+  font-weight: 500 !important;
+  padding: 7px 16px !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius) !important;
+  text-transform: none !important;
+  transition: all 0.2s !important;
+}
+
+.action-btn-secondary:hover {
+  background: var(--bg-raised) !important;
+  border-color: var(--text-3) !important;
+  color: var(--text-1) !important;
+}
+
+.action-btn-danger {
+  background: transparent !important;
+  color: var(--red) !important;
+  font-size: 0.8rem !important;
+  font-weight: 500 !important;
+  padding: 7px 16px !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius) !important;
+  text-transform: none !important;
+  transition: all 0.2s !important;
+}
+
+.action-btn-danger:hover {
+  background: var(--red-subtle) !important;
+  border-color: var(--red) !important;
+}
